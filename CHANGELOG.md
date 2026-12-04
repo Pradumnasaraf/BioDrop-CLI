@@ -1,3 +1,12 @@
+## [2.7.3](https://github.com/Pradumnasaraf/BioDrop-CLI/compare/v2.7.2...v2.7.3) (2026-12-04)
+
+
+### Bug Fixes
+
+* **ci:** publish to npm with trusted publishing instead of a token ([#114](https://github.com/Pradumnasaraf/BioDrop-CLI/issues/114)) ([0dcf7bf](https://github.com/Pradumnasaraf/BioDrop-CLI/commit/0dcf7bfa2d3828259fb90bc2a6fea43cebb9ba15))
+
+
+
 ## [2.7.2](https://github.com/Pradumnasaraf/BioDrop-CLI/compare/v2.7.1...v2.7.2) (2026-12-04)
 
 
@@ -37,15 +46,6 @@
 ### Features
 
 * change CLI name to BioDrop ([e2fa142](https://github.com/Pradumnasaraf/BioDrop-CLI/commit/e2fa142c9c8be6a1a465b9b49bd26ddaf2d1f8d9))
-
-
-
-## [2.5.1](https://github.com/Pradumnasaraf/BioDrop-CLI/compare/v2.5.0...v2.5.1) (2023-06-24)
-
-
-### Bug Fixes
-
-* lint issues ([904e2e7](https://github.com/Pradumnasaraf/BioDrop-CLI/commit/904e2e7f74c8afd54ae9368c69145893595565cb))
 
 
 
