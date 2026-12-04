@@ -1,3 +1,12 @@
+## [2.7.2](https://github.com/Pradumnasaraf/BioDrop-CLI/compare/v2.7.1...v2.7.2) (2026-12-04)
+
+
+### Bug Fixes
+
+* **ci:** drop pull_request_target from greetings, now blocked by GitHub ([#113](https://github.com/Pradumnasaraf/BioDrop-CLI/issues/113)) ([b15af9a](https://github.com/Pradumnasaraf/BioDrop-CLI/commit/b15af9ad3a0a462079639945f3d23cc71bfc9e35))
+
+
+
 ## [2.7.1](https://github.com/Pradumnasaraf/BioDrop-CLI/compare/v2.7.0...v2.7.1) (2026-12-04)
 
 
@@ -37,15 +46,6 @@
 ### Bug Fixes
 
 * lint issues ([904e2e7](https://github.com/Pradumnasaraf/BioDrop-CLI/commit/904e2e7f74c8afd54ae9368c69145893595565cb))
-
-
-
-# [2.5.0](https://github.com/Pradumnasaraf/BioDrop-CLI/compare/v2.4.0...v2.5.0) (2023-06-17)
-
-
-### Features
-
-* Convert code to ES6 modules ([#71](https://github.com/Pradumnasaraf/BioDrop-CLI/issues/71)) ([641737a](https://github.com/Pradumnasaraf/BioDrop-CLI/commit/641737a104ddacd984c64f7f41414665ab075e63))
 
 
 
