@@ -1,6 +1,7 @@
 name: NPM Package
 
 on:
+  workflow_dispatch:
   release:
     types: [published]
 
