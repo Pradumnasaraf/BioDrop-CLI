@@ -1,3 +1,12 @@
+## [2.7.1](https://github.com/Pradumnasaraf/BioDrop-CLI/compare/v2.7.0...v2.7.1) (2026-12-04)
+
+
+### Bug Fixes
+
+* **ci:** use GITHUB_TOKEN for releases and start publish workflows directly ([#112](https://github.com/Pradumnasaraf/BioDrop-CLI/issues/112)) ([f003e8b](https://github.com/Pradumnasaraf/BioDrop-CLI/commit/f003e8b24d11d9a0eceaba556d9b18141bb8f78a))
+
+
+
 # [2.7.0](https://github.com/Pradumnasaraf/BioDrop-CLI/compare/v2.6.0...v2.7.0) (2023-09-13)
 
 
@@ -37,15 +46,6 @@
 ### Features
 
 * Convert code to ES6 modules ([#71](https://github.com/Pradumnasaraf/BioDrop-CLI/issues/71)) ([641737a](https://github.com/Pradumnasaraf/BioDrop-CLI/commit/641737a104ddacd984c64f7f41414665ab075e63))
-
-
-
-# [2.4.0](https://github.com/Pradumnasaraf/BioDrop-CLI/compare/v2.3.2...v2.4.0) (2023-06-15)
-
-
-### Features
-
-* Add profile search functionality ([#66](https://github.com/Pradumnasaraf/BioDrop-CLI/issues/66)) ([5716860](https://github.com/Pradumnasaraf/BioDrop-CLI/commit/57168606a0f77bfb9303c9b9e6cd9ef489026cfd))
 
 
 
